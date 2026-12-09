@@ -1,2 +1,3 @@
 # fitcoreoficial-redirect
-Leva o endereço antigo fitcoreoficial.com.br para kaizly.com.br
+
+O FITCORE agora se chama Kaizly. Este site só leva quem abre **fitcoreoficial.com.br** para **kaizly.com.br**, no mesmo caminho.
